@@ -2,7 +2,7 @@
 
 void BuildSwitchStatement()
 {
-    Console.WriteLine("Enter a month (1-12):");
+    Console.Write("Enter a month (1-12): ");
     int month = Convert.ToInt32(Console.ReadLine());
     string monthName;
 
